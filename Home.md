@@ -1,1 +1,1 @@
-Welcome to the GQuest wiki!
+Это вики для GQuest
